@@ -1,19 +1,22 @@
+
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/hanken-grotesk";
 import "./globals.css";
 
-<meta 
-  name="google-site-verification" 
-  content="b2yd-nFYZ-6O1ubuzIoC4a3u-vy2I6ewGVnJHInaoeo" 
-  />
-
 export const metadata: Metadata = {
   title: "DevFox | Web, Mobile and Custom Software Development",
+
   description:
     "DevFox is a software company in Punjab, Pakistan. We design and build websites, mobile apps and custom software for businesses worldwide.",
-    verification: {
+
+  verification: {
     google: "b2yd-nFYZ-6O1ubuzIoC4a3u-vy2I6ewGVnJHInaoeo",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
