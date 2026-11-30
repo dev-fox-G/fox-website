@@ -4,7 +4,7 @@ import type { NextConfig } from "next";
 const basePath = process.env.BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
-  output: "export", // static HTML, deployable to GitHub Pages / any static host
+  // output: "export", // static HTML, deployable to GitHub Pages / any static host
   basePath,
   trailingSlash: true,
   images: { unoptimized: true }, // required for static export
