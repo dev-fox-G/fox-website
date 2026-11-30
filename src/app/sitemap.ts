@@ -1,10 +1,9 @@
-
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://www.devfoxglobal.site/",
+      url: "https://devfoxglobal.site",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
