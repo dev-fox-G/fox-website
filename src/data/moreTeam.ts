@@ -1,5 +1,5 @@
 import type { StaticImageData } from "next/image";
-import type { SocialLinks } from "@/data/site";
+// import type { SocialLinks } from "@/data/site";
 
 /* ==========================================================
    "View full team" content.
