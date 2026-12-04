@@ -33,8 +33,8 @@ export const founderNotes: Record<string, string> = {
  * These four are placeholders. Replace them with your real team.
  */
 export const moreTeam: Person[] = [
-  { name: "Team Member 1", role: "Frontend Developer", note: "Builds fast, accessible interfaces." },
-  { name: "Team Member 2", role: "UI/UX Designer", note: "Designs clear, friendly products." },
-  { name: "Team Member 3", role: "Mobile App Developer", note: "Ships apps for iOS and Android." },
-  { name: "Team Member 4", role: "AI Engineer", note: "Adds smart features and automation." },
+  { name: "Muhammad Ali", role: "Frontend Developer", note: "Builds fast, accessible interfaces." },
+  // { name: "Team Member 2", role: "UI/UX Designer", note: "Designs clear, friendly products." },
+  // { name: "Team Member 3", role: "Mobile App Developer", note: "Ships apps for iOS and Android." },
+  // { name: "Team Member 4", role: "AI Engineer", note: "Adds smart features and automation." },
 ];
