@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { team } from "@/data/site";
 import { founderNotes, moreTeam, type Person } from "@/data/moreTeam";
-import SocialLinks from "./SocialLinks";
 
 function initials(name: string) {
   return name
@@ -58,12 +57,6 @@ export default function FullTeam() {
           <h3 className="mt-5 text-[1.3rem] font-semibold">{person.name}</h3>
           <p className="mt-1 font-semibold text-brand">{person.role}</p>
           {person.note && <p className="mt-3 text-[0.97rem]">{person.note}</p>}
-
-          /* {person.social && (
-            <div className="mt-3">
-              <SocialLinks links={person.social} who={person.name} plain className="mt-0! justify-center" />
-            </div>
-          )} */
         </li>
       ))}
     </ul>
