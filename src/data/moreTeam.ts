@@ -19,8 +19,8 @@ export type Person = {
 
 /** Short line shown under each founder in the full-team view (key = the founder's name). */
 export const founderNotes: Record<string, string> = {
-  "SM ASSAM": "I am a Master Developer.",
-  "IZRAR SHAHZAD": "EVERYTHING EVERYTHING.",
+  "SM Assam": "I am a Master Developer.",
+  "Izrar Shahzad": "EVERYTHING EVERYTHING.",
 };
 
 /**
