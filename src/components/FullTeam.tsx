@@ -59,11 +59,11 @@ export default function FullTeam() {
           <p className="mt-1 font-semibold text-brand">{person.role}</p>
           {person.note && <p className="mt-3 text-[0.97rem]">{person.note}</p>}
 
-          {person.social && (
+          /* {person.social && (
             <div className="mt-3">
               <SocialLinks links={person.social} who={person.name} plain className="mt-0! justify-center" />
             </div>
-          )}
+          )} */
         </li>
       ))}
     </ul>
