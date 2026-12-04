@@ -14,7 +14,7 @@ export type Person = {
   /** Photo (optional). Without a photo, a circle with initials is shown. */
   photo?: StaticImageData;
   /** Social links (optional). Any missing link is simply not shown. */
-  social?: SocialLinks;
+  // social?: SocialLinks;
 };
 
 /** Short line shown under each founder in the full-team view (key = the founder's name). */
