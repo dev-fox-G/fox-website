@@ -19,15 +19,15 @@ export type Person = {
 
 /** Short line shown under each founder in the full-team view (key = the founder's name). */
 export const founderNotes: Record<string, string> = {
-  "SM Assam": "Leads strategy and client relationships.",
-  "Izrar Shahzad": "Designs how your product is built and scaled.",
+  "SM ASSAM": "I am a Master Developer.",
+  "IZRAR SHAHZAD": "EVERYTHING EVERYTHING.",
 };
 
 /**
  * These four are placeholders. Replace them with your real team.
  */
 export const moreTeam: Person[] = [
-  { name: "Muhammad Ali", role: "Frontend Developer", note: "Builds fast, accessible interfaces." },
+  { name: "MUHAMMAD ALI", role: "Frontend Developer", note: "Builds fast, accessible interfaces." },
   // { name: "Team Member 2", role: "UI/UX Designer", note: "Designs clear, friendly products." },
   // { name: "Team Member 3", role: "Mobile App Developer", note: "Ships apps for iOS and Android." },
   // { name: "Team Member 4", role: "AI Engineer", note: "Adds smart features and automation." },
