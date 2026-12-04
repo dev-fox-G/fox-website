@@ -1,5 +1,5 @@
 import type { StaticImageData } from "next/image";
-// import type { SocialLinks } from "@/data/site";
+import type { SocialLinks } from "@/data/site";
 
 /* ==========================================================
    "View full team" content.
@@ -24,12 +24,6 @@ export const founderNotes: Record<string, string> = {
 };
 
 /**
- * TO ADD A TEAM MEMBER: copy one block below and edit it.
- * To use a photo:
- *   1. put the image in  src/assets/  (for example ali.jpg)
- *   2. add at the top of this file:   import ali from "@/assets/ali.jpg";
- *   3. add inside the member:         photo: ali,
- *
  * These four are placeholders. Replace them with your real team.
  */
 export const moreTeam: Person[] = [
